@@ -3,79 +3,162 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0f19">
-  <meta name="description" content="Portafolio de Julian Garcia, desarrollador full stack. Conoce Nottece, Social Browser y Nos Fuimos de Finca.">
-  <title>Julian Garcia · Desarrollador full stack</title>
+  <meta name="theme-color" content="#f3f5f0">
+  <meta name="description" content="Proyectos y avances de Julian Garcia, desarrollador full stack. Explora capturas, repositorios, documentación y proyectos en línea.">
+  <meta property="og:title" content="Julian Garcia · Portafolio de desarrollo">
+  <meta property="og:description" content="Nottece, Social Browser, Nos Fuimos de Finca y otros proyectos de desarrollo.">
+  <meta property="og:url" content="https://camilolayos54-dotcom.github.io/">
+  <title>Julian Garcia · Portafolio de desarrollo</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="inicio">
   <a class="skip" href="#contenido">Ir al contenido</a>
   <header class="wrap top">
-    <a class="brand" href="#inicio"><span aria-hidden="true">JG</span> Julian Garcia</a>
+    <a class="brand" href="#inicio">Julian Garcia</a>
     <nav aria-label="Navegación principal">
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </header>
+
   <main id="contenido" class="wrap">
-    <section class="hero" id="inicio" aria-labelledby="titulo">
-      <div class="hero-copy">
-        <p class="eyebrow">Desarrollador full stack</p>
-        <h1 id="titulo">Construyo apps<br class="desktop"> de la idea <em>al código.</em></h1>
-        <p class="intro">Soy Julian Garcia. Desarrollo aplicaciones web y de escritorio con TypeScript, React, Node.js y Electron.</p>
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <p class="eyebrow">Desarrollador full stack junior</p>
+        <h1 id="titulo">Julian Garcia</h1>
+        <p class="intro">Trabajo en aplicaciones web y de escritorio con TypeScript, React y Node.js. Aquí reúno lo que he avanzado en mis proyectos y los enlaces para ver el código o probarlos.</p>
         <div class="actions">
-          <a class="button primary" href="#proyectos">Ver proyectos</a>
-          <a class="button secondary" href="https://github.com/camilolayos54-dotcom">GitHub</a>
+          <a class="button" href="#proyectos">Ver avances</a>
+          <a class="text-link" href="https://github.com/camilolayos54-dotcom">Mi GitHub</a>
         </div>
       </div>
-      <figure class="hero-art">
-        <img src="assets/zorro-azul.webp" alt="" width="1200" height="840" fetchpriority="high">
-      </figure>
+      <aside class="index" aria-labelledby="indice">
+        <h2 id="indice">En esta página</h2>
+        <ul>
+          <li><a href="#nottece">Nottece</a><span>Escritorio</span></li>
+          <li><a href="#social-browser">Social Browser</a><span>Escritorio</span></li>
+          <li><a href="#nos-fuimos-de-finca">Nos Fuimos de Finca</a><span>Web</span></li>
+          <li><a href="#otros">Otros proyectos</a><span>Móvil y Linux</span></li>
+        </ul>
+      </aside>
     </section>
 
     <section class="work" id="proyectos" aria-labelledby="trabajo">
-      <header class="section-head">
-        <h2 id="trabajo">Proyectos destacados</h2>
-      </header>
-      <div class="projects">
-        <article class="project">
-          <div class="tile note" aria-hidden="true"><span>N.</span></div>
-          <div>
-            <p class="type">Escritorio · Código abierto</p>
-            <h3>Nottece</h3>
-            <p>App de estudio con notas Markdown, tareas y un mentor que organiza el plan de estudio. Las notas quedan como archivos locales.</p>
-          </div>
-          <a class="button secondary project-link" href="https://github.com/Lessteps/Nottece_Note_Taking" aria-label="Ver el código de Nottece">Ver código</a>
+      <h2 id="trabajo">Proyectos y avances</h2>
+
+      <article class="project featured" id="nottece" aria-labelledby="titulo-nottece">
+        <div>
+          <p class="meta">Escritorio · Electron y React</p>
+          <h3 id="titulo-nottece">Nottece</h3>
+          <p>Aplicación de código abierto para tomar apuntes y organizar el estudio. El editor guarda las notas como archivos Markdown en el equipo. Puedes abrirlas con otro editor, enlazarlas entre sí o usarlas junto con el plan de estudio del Mentor.</p>
+          <ul class="project-links" aria-label="Enlaces de Nottece">
+            <li><a href="https://github.com/Lessteps/Nottece_Note_Taking">Repositorio</a></li>
+            <li><a href="https://github.com/Lessteps/Nottece_Note_Taking/releases/tag/v0.1.0">Descargas v0.1.0</a></li>
+            <li><a href="https://github.com/Lessteps/Nottece_Note_Taking/blob/main/docs_site/guia/modulos.es.md">Guía de módulos</a></li>
+          </ul>
+        </div>
+        <figure class="capture">
+          <img src="assets/nottece-editor.png" width="1416" height="900" alt="Editor de Nottece con árbol de archivos, una nota Markdown abierta y el esquema del documento a la derecha.">
+          <figcaption>Editor de escritorio. La captura muestra el nombre anterior, NoteVault.</figcaption>
+        </figure>
+        <div class="changes">
+          <h4>Avances posteriores a la versión v0.1.0</h4>
+          <ul>
+            <li><time datetime="2026-11-22">22 nov. 2026</time><span>Actualicé la indexación de archivos de la bóveda y la forma en que el Mentor localiza temas del plan. <a href="https://github.com/Lessteps/Nottece_Note_Taking/commit/76751551b0492d9a948179e1820f8a7680ea1347">Ver el cambio en Nottece</a>.</span></li>
+            <li><time datetime="2026-11-20">20 nov. 2026</time><span>El guardado automático vuelve a intentar escribir si falla el primer intento. El cambio se verificó en Electron. <a href="https://github.com/Lessteps/Nottece_Note_Taking/commit/a75318cbb503e886db2a7816d0897bd0f6b0b304">Ver el cambio de guardado</a>.</span></li>
+            <li><time datetime="2026-11-20">20 nov. 2026</time><span>Mejoré la edición de imágenes en Markdown y su comportamiento cuando cambia el ancho de la ventana. <a href="https://github.com/Lessteps/Nottece_Note_Taking/commit/9e861bdd206d1ef5b536d48526c354bdd698e16d">Ver el cambio de imágenes</a>.</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project split" id="social-browser" aria-labelledby="titulo-browser">
+        <div>
+          <p class="meta">Escritorio · Electron y JavaScript</p>
+          <h3 id="titulo-browser">Social Browser</h3>
+          <p>Navegador de escritorio para gestionar varias redes sin mezclar sesiones. Por ejemplo, puedes mantener un perfil personal y otro para un proyecto, cada uno con sus cuentas y accesos directos.</p>
+          <ul class="project-links" aria-label="Enlaces de Social Browser">
+            <li><a href="https://github.com/camilolayos54-dotcom/social-browser">Repositorio</a></li>
+            <li><a href="https://github.com/camilolayos54-dotcom/social-browser/blob/main/README.md">Instalación y uso</a></li>
+          </ul>
+        </div>
+        <div class="changes">
+          <h4>Avances de noviembre de 2026</h4>
+          <ul>
+            <li>Las búsquedas de Facebook admiten frases completas y permiten abrir varias búsquedas desde el mismo panel. <a href="https://github.com/camilolayos54-dotcom/social-browser/commit/462374e16863b1a4bfab00476e12d4f3c6b6fd96">Ver el cambio de búsquedas</a>.</li>
+            <li>El tema oscuro de la app dejó de afectar el fondo de las páginas sin estilos propios, que podían quedar difíciles de leer. <a href="https://github.com/camilolayos54-dotcom/social-browser/commit/31fbb4662523bab1742417f3e6c9f6da17119ed9">Ver el cambio de visualización</a>.</li>
+            <li>El escaneo pasó a una barra compacta para dejar visible la página mientras se ejecuta. <a href="https://github.com/camilolayos54-dotcom/social-browser/commit/deab0ea6e813b26a0990a0217c4011bc2e6687da">Ver el cambio en el panel</a>.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project split" id="nos-fuimos-de-finca" aria-labelledby="titulo-finca">
+        <div>
+          <p class="meta">Web · Reservas</p>
+          <h3 id="titulo-finca">Nos Fuimos de Finca</h3>
+          <p>Plataforma para buscar fincas de recreo. El flujo público permite elegir destino, fechas y número de huéspedes antes de pasar al catálogo.</p>
+          <ul class="project-links" aria-label="Enlaces de Nos Fuimos de Finca">
+            <li><a href="https://www.nosfuimosdefinca.com/">Sitio público</a></li>
+            <li><a href="https://www.nosfuimosdefinca.com/src/pages/catalog/catalog.html">Ver catálogo</a></li>
+          </ul>
+        </div>
+        <div class="changes">
+          <h4>Avances de octubre de 2026</h4>
+          <ul>
+            <li>El calendario de fechas quedó dentro del buscador, con ayuda y una opción para limpiar la selección.</li>
+            <li>El formulario incorporó un filtro para fincas que aceptan mascotas.</li>
+            <li>El registro separó nombres y apellidos y se ajustaron el menú en pantallas medianas y el contraste del botón de la página 404.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="other" id="otros" aria-labelledby="otros-proyectos">
+      <h2 id="otros-proyectos">Otros proyectos</h2>
+      <div class="other-grid">
+        <article>
+          <p class="meta">Móvil y web · React Native, Expo y SQLite</p>
+          <h3>Bakery Catalog &amp; POS</h3>
+          <p>Un catálogo y punto de venta para panaderías. Incluye promociones por cantidad, edición de productos y respaldos en JSON. El catálogo móvil guarda los datos en SQLite para trabajar sin conexión.</p>
+          <p class="update"><time datetime="2026-11-18">18 nov. 2026</time> · Documenté la arquitectura y cómo ejecutar el catálogo en Android o en el navegador.</p>
+          <ul class="project-links" aria-label="Enlaces de Bakery Catalog">
+            <li><a href="https://github.com/camilolayos54-dotcom/bakery-catalog">Repositorio</a></li>
+            <li><a href="https://github.com/camilolayos54-dotcom/bakery-catalog/commit/40f99f4e01af8c827a8f362769064f0b0dfe21f0">Actualización de la guía</a></li>
+          </ul>
         </article>
-        <article class="project">
-          <div class="tile browser" aria-hidden="true"><span>SB</span></div>
-          <div>
-            <p class="type">Escritorio · Electron</p>
-            <h3>Social Browser</h3>
-            <p>Navegador para reunir redes sociales en una ventana y separar las sesiones personales y de trabajo por perfil.</p>
-          </div>
-          <a class="button secondary project-link" href="https://github.com/camilolayos54-dotcom/social-browser" aria-label="Ver el código de Social Browser">Ver código</a>
+        <article>
+          <p class="meta">Linux · TypeScript y Canvas</p>
+          <h3>Mouse Precision Studio</h3>
+          <p>Herramienta para medir el movimiento del puntero con ejercicios de línea y círculo. Registra la desviación y exporta los datos de una sesión para poder revisarlos después.</p>
+          <p class="update"><time datetime="2026-11-18">18 nov. 2026</time> · Primera versión del repositorio con ejercicios guiados y exportación de sesiones.</p>
+          <ul class="project-links" aria-label="Enlaces de Mouse Precision Studio">
+            <li><a href="https://github.com/camilolayos54-dotcom/mouse-precision-linux">Código y requisitos</a></li>
+          </ul>
         </article>
-        <article class="project">
-          <div class="tile finca" aria-hidden="true"><span>NF</span></div>
-          <div>
-            <p class="type">Web · Reservas</p>
-            <h3>Nos Fuimos de Finca</h3>
-            <p>Plataforma para explorar fincas de recreo, consultar disponibilidad y solicitar una reserva. Los propietarios pueden gestionar las solicitudes.</p>
-          </div>
-          <a class="button secondary project-link" href="https://www.nosfuimosdefinca.com/" aria-label="Visitar Nos Fuimos de Finca">Visitar sitio</a>
+        <article>
+          <p class="meta">Prototipo · React, Java y Python</p>
+          <h3>SmartReconcile</h3>
+          <p>Proyecto de conciliación bancaria. La arquitectura separa la interfaz de revisión, el servicio principal y el procesamiento de extractos.</p>
+          <p class="update">El repositorio contiene la base del prototipo y documentación sobre módulos, datos y flujo de revisión.</p>
+          <ul class="project-links" aria-label="Enlaces de SmartReconcile">
+            <li><a href="https://github.com/camilolayos54-dotcom/SmartReconcile1">Repositorio</a></li>
+            <li><a href="https://github.com/camilolayos54-dotcom/SmartReconcile1/blob/main/docs/05-architectural-design/9-component-diagram-c4-model.md">Arquitectura</a></li>
+          </ul>
         </article>
       </div>
     </section>
 
     <section class="contact" id="contacto" aria-labelledby="contact-title">
       <div>
-        <h2 id="contact-title">Hablemos.</h2>
-        <p>Encuéntrame en LinkedIn para conversar sobre proyectos y oportunidades.</p>
+        <h2 id="contact-title">Contacto</h2>
+        <p>Si quieres hablar de una vacante o tienes preguntas sobre algún proyecto, puedes escribirme por LinkedIn.</p>
       </div>
-      <a class="button primary" href="https://www.linkedin.com/in/julian-garcia-606387380/">Conectar en LinkedIn</a>
+      <a class="button" href="https://www.linkedin.com/in/julian-garcia-606387380/">Contactar por LinkedIn</a>
     </section>
   </main>
-  <footer class="wrap footer"><span>Julian Garcia</span><a href="#inicio">Volver al inicio</a></footer>
+
+  <footer class="wrap footer">
+    <a href="#inicio">Volver al inicio</a>
+    <a href="https://github.com/camilolayos54-dotcom/camilolayos54-dotcom.github.io">Código del portafolio</a>
+  </footer>
 </body>
 </html>
