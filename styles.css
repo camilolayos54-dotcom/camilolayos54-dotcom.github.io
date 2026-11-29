@@ -45,7 +45,12 @@ h1 { margin-block: .4rem .85rem; font: 400 clamp(3.4rem, 8vw, 7rem)/.98 var(--se
 .index li { display: flex; justify-content: space-between; gap: .55rem; border-bottom: 1px solid var(--border); padding-block: .48rem; }
 .index span { text-align: right; color: var(--muted); font-size: .88rem; }
 
-.work > h2, .other > h2, .contact h2 { font: 400 clamp(2.25rem, 4.7vw, 3.65rem)/1.08 var(--serif); letter-spacing: -.055em; }
+.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, .49fr); gap: 1.5rem 2.5rem; padding-block: 1.55rem clamp(2.7rem, 6vw, 4rem); border-top: 1px solid var(--border); }
+.about p { max-width: 65ch; color: var(--muted); margin-top: .75rem; }
+.about-links { align-self: center; border-left: 2px solid var(--border); padding-left: 1.15rem; }
+.about-links h3 { margin-bottom: .55rem; font-size: 1rem; }
+.about-links a { display: block; width: fit-content; margin-block: .3rem; }
+.about h2, .work > h2, .other > h2, .contact h2 { font: 400 clamp(2.25rem, 4.7vw, 3.65rem)/1.08 var(--serif); letter-spacing: -.055em; }
 .work > h2, .other > h2 { margin-bottom: 1.1rem; }
 .project { display: grid; gap: 1.5rem 2.25rem; padding: clamp(1.25rem, 3.1vw, 2.25rem); }
 .project h3, .other h3 { margin-block: .22rem .55rem; font-weight: 730; letter-spacing: -.045em; }
@@ -82,7 +87,7 @@ time { font-variant-numeric: tabular-nums; }
 
 @media (max-width: 43rem) {
   .wrap { width: calc(100% - 2rem); }
-  .hero, .featured, .split, .other-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero, .about, .featured, .split, .other-grid { grid-template-columns: minmax(0, 1fr); }
   .hero { gap: 2rem; }
   .split { padding-inline: .25rem; }
 }
